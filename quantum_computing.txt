@@ -1,0 +1,11 @@
+Quantum Computing Breakthrough at MIT
+
+Scientists at MIT have achieved a major breakthrough in quantum computing, successfully maintaining quantum coherence at room temperature for the first time in history. This landmark development could fundamentally revolutionize computing power and enable practical quantum computers within the next decade.
+
+The research team, led by Professor Sarah Chen, used a novel approach with topological qubits that are naturally protected from environmental interference — a problem that has plagued quantum computing research for decades. Traditional qubits require cooling to temperatures near absolute zero, making them impractical for widespread deployment.
+
+The new topological qubits exploit the mathematical properties of certain materials to create quantum states that are inherently robust against decoherence. In experiments, the team maintained quantum states for over 10 milliseconds at room temperature, a thousandfold improvement over previous records.
+
+Industry experts predict this could accelerate timelines for quantum advantage in drug discovery, materials science, cryptography, and optimization problems. IBM and Google have already announced partnerships with the MIT team to explore commercial applications.
+
+The research was published in the journal Nature and was partly funded by DARPA and the National Science Foundation.

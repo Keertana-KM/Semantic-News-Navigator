@@ -1,0 +1,13 @@
+Electric Vehicle Market Reaches Tipping Point
+
+Global electric vehicle sales surpassed 20 million units in 2024, representing 25% of all new car sales worldwide — a milestone that analysts say marks the irreversible tipping point for EV adoption. China remains the dominant market, accounting for 60% of global EV sales, while Europe and the United States are experiencing rapid growth.
+
+Battery technology has advanced dramatically, with new lithium iron phosphate (LFP) and solid-state batteries offering 500+ mile ranges, 15-minute fast charging, and improved safety compared to earlier lithium-ion designs. BYD, the Chinese automaker, surpassed Tesla as the world's largest EV seller by volume, while Tesla remains dominant in the premium segment.
+
+Charging infrastructure has expanded significantly, with over 3 million public fast chargers now deployed globally. In the US, the National EV Infrastructure program has accelerated deployment along major highways, addressing the range anxiety that previously deterred many buyers.
+
+The total cost of ownership for EVs now equals or beats comparable gasoline vehicles in most markets when accounting for lower fuel and maintenance costs over a vehicle's lifetime. Government incentives and falling battery costs have brought purchase prices close to parity with combustion vehicles.
+
+The transition is reshaping supply chains. Traditional automakers are investing hundreds of billions in EV platforms while simultaneously managing the decline of their combustion engine businesses. Ford and GM have restructured into separate EV and legacy divisions. The shift has devastated some supplier sectors while creating enormous opportunities in battery manufacturing and power electronics.
+
+Electricity grid operators are grappling with the surge in demand while also benefiting from EV batteries as distributed storage that can stabilize grids during peak demand periods.
